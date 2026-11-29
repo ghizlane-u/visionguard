@@ -1,0 +1,11 @@
+path: C:/Users/MAHMOOOOODA/Downloads/VisionGuard_AI_Notebooks_new/VisionGuard_AI_Notebooks/datasets/NEU-DET_YOLO
+train: images/train
+val: images/validation
+nc: 6
+names:
+- crazing
+- inclusion
+- patches
+- pitted_surface
+- rolled-in_scale
+- scratches

@@ -1,0 +1,15 @@
+torch
+torchvision
+opencv-python
+numpy
+pandas
+matplotlib
+Pillow
+scikit-learn
+tqdm
+PyYAML
+ultralytics
+fastapi
+uvicorn[standard]
+streamlit
+python-multipart
